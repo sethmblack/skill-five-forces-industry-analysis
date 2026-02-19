@@ -3,7 +3,7 @@ name: five-forces-industry-analysis
 description: Systematically assess industry attractiveness and competitive dynamics using Porter's Five Forces framework to determine profit potential and identify strategic implications.
 license: MIT
 metadata:
-  version: 1.0.4010
+  version: 1.0.4011
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
